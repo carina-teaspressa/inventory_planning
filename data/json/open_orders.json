@@ -1,11 +1,11 @@
 {
- "pulled_at": "2026-12-11T06:25:47Z",
+ "pulled_at": "2026-12-12T06:23:20Z",
  "statuses": [
   "awaiting_shipment",
   "on_hold"
  ],
- "order_count": 31,
- "line_count": 78,
+ "order_count": 22,
+ "line_count": 62,
  "lines": [
   {
    "order_number": "WH010017",
@@ -120,190 +120,6 @@
    "qty": 24
   },
   {
-   "order_number": "9FQ9DSKPWJ",
-   "order_date": "2026-06-30",
-   "status": "awaiting_shipment",
-   "store": "Faire",
-   "sku": "GS111",
-   "qty": 246
-  },
-  {
-   "order_number": "GGYJJDHT3E",
-   "order_date": "2026-07-06",
-   "status": "awaiting_shipment",
-   "store": "Faire",
-   "sku": "TA005-CR",
-   "qty": 12
-  },
-  {
-   "order_number": "DZMR365H28",
-   "order_date": "2026-07-07",
-   "status": "awaiting_shipment",
-   "store": "Faire",
-   "sku": "GS104",
-   "qty": 6
-  },
-  {
-   "order_number": "DZMR365H28",
-   "order_date": "2026-07-07",
-   "status": "awaiting_shipment",
-   "store": "Faire",
-   "sku": "TB009",
-   "qty": 6
-  },
-  {
-   "order_number": "DZMR365H28",
-   "order_date": "2026-07-07",
-   "status": "awaiting_shipment",
-   "store": "Faire",
-   "sku": "TB016",
-   "qty": 6
-  },
-  {
-   "order_number": "W68W2FZ2KT",
-   "order_date": "2026-12-08",
-   "status": "awaiting_shipment",
-   "store": "Faire",
-   "sku": "GS101",
-   "qty": 12
-  },
-  {
-   "order_number": "W68W2FZ2KT",
-   "order_date": "2026-12-08",
-   "status": "awaiting_shipment",
-   "store": "Faire",
-   "sku": "GS102",
-   "qty": 6
-  },
-  {
-   "order_number": "W68W2FZ2KT",
-   "order_date": "2026-12-08",
-   "status": "awaiting_shipment",
-   "store": "Faire",
-   "sku": "GS105",
-   "qty": 12
-  },
-  {
-   "order_number": "W68W2FZ2KT",
-   "order_date": "2026-12-08",
-   "status": "awaiting_shipment",
-   "store": "Faire",
-   "sku": "GS106",
-   "qty": 12
-  },
-  {
-   "order_number": "W68W2FZ2KT",
-   "order_date": "2026-12-08",
-   "status": "awaiting_shipment",
-   "store": "Faire",
-   "sku": "GS107",
-   "qty": 12
-  },
-  {
-   "order_number": "W68W2FZ2KT",
-   "order_date": "2026-12-08",
-   "status": "awaiting_shipment",
-   "store": "Faire",
-   "sku": "GS121",
-   "qty": 12
-  },
-  {
-   "order_number": "W68W2FZ2KT",
-   "order_date": "2026-12-08",
-   "status": "awaiting_shipment",
-   "store": "Faire",
-   "sku": "GS124",
-   "qty": 12
-  },
-  {
-   "order_number": "W68W2FZ2KT",
-   "order_date": "2026-12-08",
-   "status": "awaiting_shipment",
-   "store": "Faire",
-   "sku": "GS125",
-   "qty": 12
-  },
-  {
-   "order_number": "W68W2FZ2KT",
-   "order_date": "2026-12-08",
-   "status": "awaiting_shipment",
-   "store": "Faire",
-   "sku": "GS128",
-   "qty": 12
-  },
-  {
-   "order_number": "W68W2FZ2KT",
-   "order_date": "2026-12-08",
-   "status": "awaiting_shipment",
-   "store": "Faire",
-   "sku": "SM012",
-   "qty": 12
-  },
-  {
-   "order_number": "5E7XR3EXF3",
-   "order_date": "2026-12-09",
-   "status": "awaiting_shipment",
-   "store": "Faire",
-   "sku": "GS003-1",
-   "qty": 6
-  },
-  {
-   "order_number": "5E7XR3EXF3",
-   "order_date": "2026-12-09",
-   "status": "awaiting_shipment",
-   "store": "Faire",
-   "sku": "GS103",
-   "qty": 6
-  },
-  {
-   "order_number": "5E7XR3EXF3",
-   "order_date": "2026-12-09",
-   "status": "awaiting_shipment",
-   "store": "Faire",
-   "sku": "GS106",
-   "qty": 6
-  },
-  {
-   "order_number": "5E7XR3EXF3",
-   "order_date": "2026-12-09",
-   "status": "awaiting_shipment",
-   "store": "Faire",
-   "sku": "GS121",
-   "qty": 6
-  },
-  {
-   "order_number": "7ZMFFP464R",
-   "order_date": "2026-12-09",
-   "status": "awaiting_shipment",
-   "store": "Faire",
-   "sku": "GS101",
-   "qty": 6
-  },
-  {
-   "order_number": "7ZMFFP464R",
-   "order_date": "2026-12-09",
-   "status": "awaiting_shipment",
-   "store": "Faire",
-   "sku": "GS124",
-   "qty": 6
-  },
-  {
-   "order_number": "7ZMFFP464R",
-   "order_date": "2026-12-09",
-   "status": "awaiting_shipment",
-   "store": "Faire",
-   "sku": "GS171",
-   "qty": 6
-  },
-  {
-   "order_number": "7ZMFFP464R",
-   "order_date": "2026-12-09",
-   "status": "awaiting_shipment",
-   "store": "Faire",
-   "sku": "GS175",
-   "qty": 6
-  },
-  {
    "order_number": "FXSYETWYKB",
    "order_date": "2026-12-10",
    "status": "awaiting_shipment",
@@ -392,244 +208,300 @@
    "qty": 36
   },
   {
-   "order_number": "OR38043",
-   "order_date": "2026-12-10",
+   "order_number": "EZ5F1NNSvc-A",
+   "order_date": "2026-12-11",
    "status": "awaiting_shipment",
    "store": "DTC",
-   "sku": "SM003",
+   "sku": "TB005",
    "qty": 1
   },
   {
-   "order_number": "OR38044",
-   "order_date": "2026-12-10",
+   "order_number": "JuUtwDLjUa-A",
+   "order_date": "2026-12-11",
    "status": "awaiting_shipment",
    "store": "DTC",
-   "sku": "GS129",
+   "sku": "GS105",
    "qty": 1
   },
   {
-   "order_number": "OR38045",
-   "order_date": "2026-12-10",
-   "status": "awaiting_shipment",
-   "store": "DTC",
-   "sku": "GS124",
-   "qty": 1
-  },
-  {
-   "order_number": "OR38045",
-   "order_date": "2026-12-10",
-   "status": "awaiting_shipment",
-   "store": "DTC",
-   "sku": "GS174",
-   "qty": 1
-  },
-  {
-   "order_number": "OR38046",
-   "order_date": "2026-12-10",
-   "status": "awaiting_shipment",
-   "store": "DTC",
-   "sku": "GS124",
-   "qty": 1
-  },
-  {
-   "order_number": "OR38048",
-   "order_date": "2026-12-10",
-   "status": "awaiting_shipment",
-   "store": "DTC",
-   "sku": "BA040-TN",
-   "qty": 2
-  },
-  {
-   "order_number": "OR38049",
-   "order_date": "2026-12-10",
-   "status": "awaiting_shipment",
-   "store": "DTC",
-   "sku": "GS114",
-   "qty": 1
-  },
-  {
-   "order_number": "OR38050",
-   "order_date": "2026-12-10",
-   "status": "awaiting_shipment",
-   "store": "DTC",
-   "sku": "BA012",
-   "qty": 2
-  },
-  {
-   "order_number": "OR38051",
-   "order_date": "2026-12-10",
-   "status": "awaiting_shipment",
-   "store": "DTC",
-   "sku": "GS095",
-   "qty": 1
-  },
-  {
-   "order_number": "OR38052",
-   "order_date": "2026-12-10",
-   "status": "awaiting_shipment",
-   "store": "DTC",
-   "sku": "GS124",
-   "qty": 1
-  },
-  {
-   "order_number": "OR38053",
-   "order_date": "2026-12-10",
-   "status": "awaiting_shipment",
-   "store": "DTC",
-   "sku": "SM003",
-   "qty": 1
-  },
-  {
-   "order_number": "OR38053",
-   "order_date": "2026-12-10",
-   "status": "awaiting_shipment",
-   "store": "DTC",
-   "sku": "SM116-GC",
-   "qty": 1
-  },
-  {
-   "order_number": "OR38054",
-   "order_date": "2026-12-10",
-   "status": "awaiting_shipment",
-   "store": "DTC",
-   "sku": "BA003-G",
-   "qty": 1
-  },
-  {
-   "order_number": "OR38055",
-   "order_date": "2026-12-10",
-   "status": "awaiting_shipment",
-   "store": "DTC",
-   "sku": "GS071",
-   "qty": 1
-  },
-  {
-   "order_number": "OR38056",
-   "order_date": "2026-12-10",
-   "status": "awaiting_shipment",
-   "store": "DTC",
-   "sku": "GS083",
-   "qty": 1
-  },
-  {
-   "order_number": "OR38056",
-   "order_date": "2026-12-10",
-   "status": "awaiting_shipment",
-   "store": "DTC",
-   "sku": "GS085",
-   "qty": 1
-  },
-  {
-   "order_number": "OR38056",
-   "order_date": "2026-12-10",
-   "status": "awaiting_shipment",
-   "store": "DTC",
-   "sku": "GS096",
-   "qty": 1
-  },
-  {
-   "order_number": "OR38056",
-   "order_date": "2026-12-10",
-   "status": "awaiting_shipment",
-   "store": "DTC",
-   "sku": "GS097",
-   "qty": 1
-  },
-  {
-   "order_number": "OR38056",
-   "order_date": "2026-12-10",
-   "status": "awaiting_shipment",
-   "store": "DTC",
-   "sku": "SM012",
-   "qty": 1
-  },
-  {
-   "order_number": "OR38056",
-   "order_date": "2026-12-10",
-   "status": "awaiting_shipment",
-   "store": "DTC",
-   "sku": "TA017-G",
-   "qty": 3
-  },
-  {
-   "order_number": "OR38057",
-   "order_date": "2026-12-10",
-   "status": "awaiting_shipment",
-   "store": "DTC",
-   "sku": "GS106",
-   "qty": 1
-  },
-  {
-   "order_number": "OR38057",
-   "order_date": "2026-12-10",
-   "status": "awaiting_shipment",
-   "store": "DTC",
-   "sku": "GS114",
-   "qty": 1
-  },
-  {
-   "order_number": "OR38058",
-   "order_date": "2026-12-10",
-   "status": "awaiting_shipment",
-   "store": "DTC",
-   "sku": "GS124",
-   "qty": 2
-  },
-  {
-   "order_number": "OR38058",
-   "order_date": "2026-12-10",
+   "order_number": "OR38080",
+   "order_date": "2026-12-11",
    "status": "awaiting_shipment",
    "store": "DTC",
    "sku": "GS175",
    "qty": 1
   },
   {
-   "order_number": "OR38059",
-   "order_date": "2026-12-10",
+   "order_number": "OR38081",
+   "order_date": "2026-12-11",
    "status": "awaiting_shipment",
    "store": "DTC",
-   "sku": "GS118",
+   "sku": "GS107",
    "qty": 1
   },
   {
-   "order_number": "OR38060",
-   "order_date": "2026-12-10",
+   "order_number": "OR38082",
+   "order_date": "2026-12-11",
+   "status": "awaiting_shipment",
+   "store": "DTC",
+   "sku": "GS090",
+   "qty": 1
+  },
+  {
+   "order_number": "OR38082",
+   "order_date": "2026-12-11",
+   "status": "awaiting_shipment",
+   "store": "DTC",
+   "sku": "GS097",
+   "qty": 1
+  },
+  {
+   "order_number": "OR38082",
+   "order_date": "2026-12-11",
+   "status": "awaiting_shipment",
+   "store": "DTC",
+   "sku": "SM012",
+   "qty": 1
+  },
+  {
+   "order_number": "OR38082",
+   "order_date": "2026-12-11",
+   "status": "awaiting_shipment",
+   "store": "DTC",
+   "sku": "TB012",
+   "qty": 1
+  },
+  {
+   "order_number": "OR38083",
+   "order_date": "2026-12-11",
+   "status": "awaiting_shipment",
+   "store": "DTC",
+   "sku": "GS129",
+   "qty": 1
+  },
+  {
+   "order_number": "OR38084",
+   "order_date": "2026-12-11",
+   "status": "awaiting_shipment",
+   "store": "DTC",
+   "sku": "GS096",
+   "qty": 1
+  },
+  {
+   "order_number": "OR38084",
+   "order_date": "2026-12-11",
+   "status": "awaiting_shipment",
+   "store": "DTC",
+   "sku": "GS124",
+   "qty": 1
+  },
+  {
+   "order_number": "OR38084",
+   "order_date": "2026-12-11",
+   "status": "awaiting_shipment",
+   "store": "DTC",
+   "sku": "GS174",
+   "qty": 1
+  },
+  {
+   "order_number": "OR38085",
+   "order_date": "2026-12-11",
+   "status": "awaiting_shipment",
+   "store": "DTC",
+   "sku": "GS114",
+   "qty": 1
+  },
+  {
+   "order_number": "OR38087",
+   "order_date": "2026-12-11",
+   "status": "awaiting_shipment",
+   "store": "DTC",
+   "sku": "BA040-PK",
+   "qty": 2
+  },
+  {
+   "order_number": "OR38089",
+   "order_date": "2026-12-11",
+   "status": "awaiting_shipment",
+   "store": "DTC",
+   "sku": "GS129",
+   "qty": 1
+  },
+  {
+   "order_number": "OR38089",
+   "order_date": "2026-12-11",
    "status": "awaiting_shipment",
    "store": "DTC",
    "sku": "SM005",
-   "qty": 2
-  },
-  {
-   "order_number": "OR38060",
-   "order_date": "2026-12-10",
-   "status": "awaiting_shipment",
-   "store": "DTC",
-   "sku": "SM006",
-   "qty": 2
-  },
-  {
-   "order_number": "OR38060",
-   "order_date": "2026-12-10",
-   "status": "awaiting_shipment",
-   "store": "DTC",
-   "sku": "SM007",
-   "qty": 2
-  },
-  {
-   "order_number": "T1160328444X1X1-A",
-   "order_date": "2026-12-10",
-   "status": "awaiting_shipment",
-   "store": "DTC",
-   "sku": "GS103",
    "qty": 1
   },
   {
-   "order_number": "T1160328444X1X1-A",
-   "order_date": "2026-12-10",
+   "order_number": "OR38089",
+   "order_date": "2026-12-11",
+   "status": "awaiting_shipment",
+   "store": "DTC",
+   "sku": "SM006",
+   "qty": 1
+  },
+  {
+   "order_number": "OR38089",
+   "order_date": "2026-12-11",
+   "status": "awaiting_shipment",
+   "store": "DTC",
+   "sku": "SM007",
+   "qty": 1
+  },
+  {
+   "order_number": "OR38089",
+   "order_date": "2026-12-11",
+   "status": "awaiting_shipment",
+   "store": "DTC",
+   "sku": "SM055-SP",
+   "qty": 1
+  },
+  {
+   "order_number": "OR38090",
+   "order_date": "2026-12-11",
+   "status": "awaiting_shipment",
+   "store": "DTC",
+   "sku": "SM006",
+   "qty": 1
+  },
+  {
+   "order_number": "OR38091",
+   "order_date": "2026-12-11",
+   "status": "awaiting_shipment",
+   "store": "DTC",
+   "sku": "BB000-GN",
+   "qty": 1
+  },
+  {
+   "order_number": "OR38091",
+   "order_date": "2026-12-11",
    "status": "awaiting_shipment",
    "store": "DTC",
    "sku": "GS104",
    "qty": 1
+  },
+  {
+   "order_number": "OR38091",
+   "order_date": "2026-12-11",
+   "status": "awaiting_shipment",
+   "store": "DTC",
+   "sku": "TB012",
+   "qty": 1
+  },
+  {
+   "order_number": "OR38091",
+   "order_date": "2026-12-11",
+   "status": "awaiting_shipment",
+   "store": "DTC",
+   "sku": "TB013",
+   "qty": 1
+  },
+  {
+   "order_number": "OR38091",
+   "order_date": "2026-12-11",
+   "status": "awaiting_shipment",
+   "store": "DTC",
+   "sku": "TB056",
+   "qty": 1
+  },
+  {
+   "order_number": "OR38092",
+   "order_date": "2026-12-11",
+   "status": "awaiting_shipment",
+   "store": "DTC",
+   "sku": "GS095",
+   "qty": 1
+  },
+  {
+   "order_number": "OR38092",
+   "order_date": "2026-12-11",
+   "status": "awaiting_shipment",
+   "store": "DTC",
+   "sku": "GS175",
+   "qty": 1
+  },
+  {
+   "order_number": "OR38092",
+   "order_date": "2026-12-11",
+   "status": "awaiting_shipment",
+   "store": "DTC",
+   "sku": "SM116-GC",
+   "qty": 2
+  },
+  {
+   "order_number": "OR38092",
+   "order_date": "2026-12-11",
+   "status": "awaiting_shipment",
+   "store": "DTC",
+   "sku": "TA005-CR",
+   "qty": 1
+  },
+  {
+   "order_number": "OR38092",
+   "order_date": "2026-12-11",
+   "status": "awaiting_shipment",
+   "store": "DTC",
+   "sku": "TA011-CL",
+   "qty": 1
+  },
+  {
+   "order_number": "S2ZU5PPCN4",
+   "order_date": "2026-12-11",
+   "status": "awaiting_shipment",
+   "store": "Faire",
+   "sku": "TA020-GN",
+   "qty": 12
+  },
+  {
+   "order_number": "S2ZU5PPCN4",
+   "order_date": "2026-12-11",
+   "status": "awaiting_shipment",
+   "store": "Faire",
+   "sku": "TA020-RD",
+   "qty": 6
+  },
+  {
+   "order_number": "STVD119521-1",
+   "order_date": "2026-12-11",
+   "status": "awaiting_shipment",
+   "store": "Tenga - Citrus Media",
+   "sku": "GS088",
+   "qty": 1
+  },
+  {
+   "order_number": "STVD119521-1",
+   "order_date": "2026-12-11",
+   "status": "awaiting_shipment",
+   "store": "Tenga - Citrus Media",
+   "sku": "GS105",
+   "qty": 2
+  },
+  {
+   "order_number": "STVD119521-1",
+   "order_date": "2026-12-11",
+   "status": "awaiting_shipment",
+   "store": "Tenga - Citrus Media",
+   "sku": "GS106",
+   "qty": 2
+  },
+  {
+   "order_number": "STVD119521-1",
+   "order_date": "2026-12-11",
+   "status": "awaiting_shipment",
+   "store": "Tenga - Citrus Media",
+   "sku": "GS142",
+   "qty": 1
+  },
+  {
+   "order_number": "STVD119521-1",
+   "order_date": "2026-12-11",
+   "status": "awaiting_shipment",
+   "store": "Tenga - Citrus Media",
+   "sku": "GS143",
+   "qty": 2
   }
  ]
 }
