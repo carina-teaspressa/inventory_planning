@@ -1,11 +1,11 @@
 {
- "pulled_at": "2026-12-25T19:13:28Z",
+ "pulled_at": "2026-12-26T17:55:57Z",
  "statuses": [
   "awaiting_shipment",
   "on_hold"
  ],
- "order_count": 51,
- "line_count": 119,
+ "order_count": 57,
+ "line_count": 130,
  "lines": [
   {
    "order_number": "WH010017",
@@ -928,6 +928,22 @@
    "qty": 6
   },
   {
+   "order_number": "5QM5QDRMNJ",
+   "order_date": "2026-12-25",
+   "status": "on_hold",
+   "store": "Faire",
+   "sku": "GS053",
+   "qty": 6
+  },
+  {
+   "order_number": "5QM5QDRMNJ",
+   "order_date": "2026-12-25",
+   "status": "on_hold",
+   "store": "Faire",
+   "sku": "GS108",
+   "qty": 6
+  },
+  {
    "order_number": "OR38460",
    "order_date": "2026-12-25",
    "status": "awaiting_shipment",
@@ -958,6 +974,78 @@
    "store": "DTC",
    "sku": "BA003-G",
    "qty": 1
+  },
+  {
+   "order_number": "OR38463",
+   "order_date": "2026-12-25",
+   "status": "awaiting_shipment",
+   "store": "DTC",
+   "sku": "GS114",
+   "qty": 1
+  },
+  {
+   "order_number": "OR38463",
+   "order_date": "2026-12-25",
+   "status": "awaiting_shipment",
+   "store": "DTC",
+   "sku": "GS115",
+   "qty": 1
+  },
+  {
+   "order_number": "OR38464",
+   "order_date": "2026-12-25",
+   "status": "awaiting_shipment",
+   "store": "DTC",
+   "sku": "GS102",
+   "qty": 1
+  },
+  {
+   "order_number": "OR38464",
+   "order_date": "2026-12-25",
+   "status": "awaiting_shipment",
+   "store": "DTC",
+   "sku": "TA017-SV",
+   "qty": 1
+  },
+  {
+   "order_number": "ZXRMP8GQZB",
+   "order_date": "2026-12-25",
+   "status": "on_hold",
+   "store": "Faire",
+   "sku": "GS056",
+   "qty": 6
+  },
+  {
+   "order_number": "ZXRMP8GQZB",
+   "order_date": "2026-12-25",
+   "status": "on_hold",
+   "store": "Faire",
+   "sku": "GS108",
+   "qty": 6
+  },
+  {
+   "order_number": "ZXRMP8GQZB",
+   "order_date": "2026-12-25",
+   "status": "on_hold",
+   "store": "Faire",
+   "sku": "GS109",
+   "qty": 6
+  },
+  {
+   "order_number": "OR38465",
+   "order_date": "2026-12-26",
+   "status": "awaiting_shipment",
+   "store": "DTC",
+   "sku": "GS124",
+   "qty": 1
+  },
+  {
+   "order_number": "OR38466",
+   "order_date": "2026-12-26",
+   "status": "awaiting_shipment",
+   "store": "DTC",
+   "sku": "GS103",
+   "qty": 2
   }
  ]
 }
